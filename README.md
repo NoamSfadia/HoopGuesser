@@ -30,13 +30,13 @@ HoopGuesser/
 │   │   └── types.ts              # Shared TypeScript types
 │   └── front/
 │       ├── HoopGuesser.tsx       # Main game UI component
-│       ├── index.html            # HTML entry point
-│       ├── main.tsx              # React entry point
-│       └── vite.config.ts        # Vite configuration
-├── schema.sql                    # Database schema
+│       ├── index.html            
+│       ├── main.tsx              
+│       └── vite.config.ts        
+├── schema.sql                    
 ├── players_125_with_deni.sql     # Player data seed file
 ├── start.bat                     # Windows startup script
-├── tsconfig.json                 # TypeScript configuration
+├── tsconfig.json                 
 └── package.json
 ```
 
